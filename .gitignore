@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+*.log
+runs/
+# model files are ignored, except the small trained demo policy
+*.pt
+!dqn_policy.pt

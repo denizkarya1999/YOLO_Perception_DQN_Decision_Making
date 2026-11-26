@@ -1,0 +1,5 @@
+numpy
+scipy          # used by ColorDetector (the toy demo)
+torch
+opencv-python  # simulation window
+ultralytics    # only needed with --yolo-weights
